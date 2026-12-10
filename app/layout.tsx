@@ -1,9 +1,9 @@
 import './globals.css';
-import type { Metadata } from 'node_modules/next';
+import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'FF ARENA - Ultimate Free Fire Esports & Tournament Platform',
-  description: 'Join daily Free Fire custom tournaments (Solo, Duo, Squad, Clash Squad). Win real cash prizes instantly credited to your wallet with 100% secure anti-cheat validation.',
+  title: 'AtmosWeather - Real-Time Weather & Air Quality Telemetry',
+  description: 'High-craft real-time weather and air quality monitoring application powered by Open-Meteo with dynamic atmospheric visuals and interactive telemetry.',
 };
 
 export default function RootLayout({
@@ -12,14 +12,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="" className="dark">
+    <html lang="en" className="dark">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
       </head>
-      <body className="bg-[#090a0f] text-gray-100 font-sans min-h-screen selection:bg-orange-500 selection:text-white">
+      <body className="bg-[#0f172a] text-slate-100 font-sans min-h-screen selection:bg-sky-500 selection:text-slate-950">
         {children}
       </body>
     </html>
