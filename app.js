@@ -1,5 +1,5 @@
 /**
- * Aetheris Meteorological Cockpit - Core Engine
+ * Weather Report Meteorological Cockpit - Core Engine
  * Real-Time Weather, Air Quality, MapLibre 3D Globe & RainViewer Radar
  */
 
