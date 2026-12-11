@@ -1,4 +1,4 @@
-# AETHER-3D • Real-Time Weather & Interactive 3D Map Cockpit
+# Weather Report • Real-Time Weather & Interactive 3D Map Cockpit
 
 A production-grade, high-craft meteorological cockpit and real-time weather analytics web application inspired by Apple Weather, Windy.com, and Ventusky. Engineered with an obsidian slate design system, live 3D terrain globe, RainViewer radar tiles, and Open-Meteo meteorological APIs.
 

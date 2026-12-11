@@ -2,7 +2,7 @@ import './globals.css';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'AtmosWeather - Real-Time Weather & Air Quality Telemetry',
+  title: 'Weather Report - Real-Time Weather & Air Quality Telemetry',
   description: 'High-craft real-time weather and air quality monitoring application powered by Open-Meteo with dynamic atmospheric visuals and interactive telemetry.',
 };
 
