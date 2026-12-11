@@ -1,50 +1,35 @@
-# FF ARENA - Free Fire Esports & Tournament Platform
+# AETHER-3D • Real-Time Weather & Interactive 3D Map Cockpit
 
-A feature-rich, high-performance web application engineered for Free Fire competitive players, tournament hosts, and esports communities.
+A production-grade, high-craft meteorological cockpit and real-time weather analytics web application inspired by Apple Weather, Windy.com, and Ventusky. Engineered with an obsidian slate design system, live 3D terrain globe, RainViewer radar tiles, and Open-Meteo meteorological APIs.
 
-## 🎮 Features
+## 🌦️ Key Features
 
-- 🔥 **Competitive Tournament Hub**: Browse daily Free Fire custom matches across **Solo, Duo, Squad, and Clash Squad (4v4)** modes in Bermuda, Kalahari, Purgatory, and Alpine maps.
-- 🔑 **Live Room Credential Center**: Real-time room ID and password countdown unlocker that automatically reveals credentials 10 minutes prior to match start.
-- 💳 **Instant Wallet & Cashouts**: Deposit funds via UPI/Paytm, track per-kill and Booyah winnings, and request instant balance withdrawals.
-- 🏆 **Live Leaderboards & Result Feed**: Weekly player rankings table tracking top earners/killers alongside verified match result reports.
-- 🛡️ **Anti-Cheat & Fair Play Compliance**: Player UID validation system, strict emulator ban enforcement, and round-the-clock Discord support.
-- 🎁 **Refer & Earn Program**: Shared referral code system rewarding players for inviting guild mates and team members.
-- 🎨 **Esports Cyberpunk Aesthetics**: High-energy dark esports styling featuring glow accents, Rajdhani typography, and crisp gaming HUD elements.
+- 🌍 **Interactive 3D Globe & Terrain Map**: Powered by MapLibre GL JS with custom dark raster tiles, smooth camera fly-to transitions on city search, and 3D pitch/tilt controls.
+- 📡 **Live Weather Radar & Cloud Overlay**: Integrates the RainViewer API with animated radar frame playback timeline scrubber for live precipitation tracking.
+- 💨 **Atmospheric Wind Stream Canvas**: Synchronized HTML5 Canvas particle simulation rendering real-time wind speed, direction, and vector flows.
+- 🌡️ **Comprehensive Open-Meteo Integration**: 
+  - Real-time Geocoding and instant city search with autocomplete.
+  - Current conditions (temperature, feels-like, humidity, pressure, visibility, UV index, sunrise/sunset).
+  - 24-hour hourly forecast curve charts with interactive hover scrubbers.
+  - 7-day daily forecast outlook.
+- 🍃 **Air Quality Intelligence**: Live AQI index, PM2.5, PM10, and Ozone breakdown.
+- 🧭 **Tactical HUD & Compass**: Wind direction compass rose and responsive meteorological instrument panels.
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Architecture
 
-- **Framework**: Next.js 14+ (React App Router)
-- **Styling**: Tailwind CSS v3
-- **Fonts**: Google Fonts (*Rajdhani* for headers, *Inter* for interface copy)
-- **Icons**: FontAwesome 6.4
+- **Core**: Vanilla ES6+ JavaScript, HTML5 Canvas, SVG
+- **Mapping**: MapLibre GL JS (`v3.6.2`) via CDN
+- **Styling**: Tailwind CSS v3 (Utility classes) + custom CSS variables
+- **Typography**: Inter (UI) & JetBrains Mono (Tabular numerals)
+- **APIs**: Open-Meteo Weather, Air Quality, & Geocoding APIs; RainViewer Public Weather Maps
 
-## 🚀 Getting Started
+## 🚀 Zero-Config Deployment (GitHub Pages Compatible)
 
-### Local Development
+This application is built as a self-contained static web app with `index.html`, `style.css`, and `app.js` located directly at the repository root. No server-side runtime or complex build step is required.
 
-1. Install project dependencies:
-```bash
-npm install
-```
-
-2. Run the local development server:
-```bash
-npm run dev
-```
-
-3. Open [http://localhost:3000](http://localhost:3000) with your browser to view the FF ARENA dashboard.
-
-4. Build for production deployment:
-```bash
-npm run build
-npm start
-```
-
-## 📜 Fair Play Guidelines
-
-- Players must enter valid Free Fire Player UIDs and In-Game Names (IGNs).
-- Scripts, macros, modded APKs, or unauthorized emulators are strictly prohibited.
+1. Enable **GitHub Pages** in your repository settings.
+2. Set the deployment source to the `main` branch (root `/`).
+3. Access your live weather cockpit instantly at `https://<username>.github.io/<repo-name>/`.
 
 ---
-Next.js project built with [Verven](https://verven.dev) Mobile AI DevOps.
+Engineered by Verven AI.
