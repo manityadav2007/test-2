@@ -658,9 +658,22 @@ function renderDailyForecast() {
 // --- Unit Toggle (°C / km/h <-> °F / mph) ---
 function toggleUnits() {
   state.unitGroup = state.unitGroup === 'metric' ? 'imperial' : 'metric';
-  const btn = document.getElementById('unitToggleBtn');
-  if (btn) {
-    btn.textContent = state.unitGroup === 'metric' ? '°C / km/h' : '°F / mph';
+  
+  const cLabel = document.getElementById('unitCelsiusLabel');
+  const fLabel = document.getElementById('unitFahrenheitLabel');
+  if (cLabel && fLabel) {
+    if (state.unitGroup === 'metric') {
+      cLabel.className = 'font-bold text-sky-600';
+      fLabel.className = 'text-slate-400 hover:text-slate-600';
+    } else {
+      cLabel.className = 'text-slate-400 hover:text-slate-600';
+      fLabel.className = 'font-bold text-sky-600';
+    }
+  } else {
+    const btn = document.getElementById('unitToggleBtn');
+    if (btn) {
+      btn.textContent = state.unitGroup === 'metric' ? '°C / km/h' : '°F / mph';
+    }
   }
   renderUI();
 }
