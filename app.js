@@ -217,7 +217,7 @@ async function fetchWeatherData(lat, lon, cityName, country) {
 function initMap() {
   map = new maplibregl.Map({
     container: 'map',
-    style: 'https://tiles.openfreemap.org/styles/dark',
+    style: 'https://tiles.openfreemap.org/styles/bright',
     center: [state.lon, state.lat],
     zoom: 7,
     pitch: 40,
@@ -424,11 +424,11 @@ function animateParticles() {
 
     particleCtx.beginPath();
     if (isSnow) {
-      particleCtx.fillStyle = `rgba(255, 255, 255, ${p.opacity})`;
+      particleCtx.fillStyle = `rgba(2, 132, 199, ${p.opacity})`;
       particleCtx.arc(p.x, p.y, Math.random() * 2 + 1, 0, Math.PI * 2);
       particleCtx.fill();
     } else {
-      particleCtx.strokeStyle = isRain ? `rgba(56, 189, 248, ${p.opacity})` : `rgba(148, 163, 184, ${p.opacity * 0.5})`;
+      particleCtx.strokeStyle = isRain ? `rgba(2, 132, 199, ${p.opacity})` : `rgba(71, 85, 105, ${p.opacity * 0.4})`;
       particleCtx.moveTo(p.x, p.y);
       particleCtx.lineTo(p.x - vx * p.length * 0.5, p.y - vy * p.length * 0.5);
       particleCtx.stroke();
@@ -549,7 +549,7 @@ function renderHourlyChart() {
   const stepX = (width - padding * 2) / (convertedTemps.length - 1);
 
   // Draw Grid Lines
-  ctx.strokeStyle = 'rgba(255, 255, 255, 0.05)';
+  ctx.strokeStyle = 'rgba(2, 132, 199, 0.12)';
   ctx.lineWidth = 1;
   ctx.beginPath();
   ctx.moveTo(padding, height - padding);
@@ -558,8 +558,8 @@ function renderHourlyChart() {
 
   // Draw Gradient Path under temperature curve
   const gradient = ctx.createLinearGradient(0, 0, 0, height);
-  gradient.addColorStop(0, 'rgba(59, 130, 246, 0.35)');
-  gradient.addColorStop(1, 'rgba(59, 130, 246, 0.0)');
+  gradient.addColorStop(0, 'rgba(2, 132, 199, 0.25)');
+  gradient.addColorStop(1, 'rgba(2, 132, 199, 0.0)');
 
   ctx.beginPath();
   convertedTemps.forEach((t, i) => {
@@ -584,7 +584,7 @@ function renderHourlyChart() {
     if (i === 0) ctx.moveTo(x, y);
     else ctx.lineTo(x, y);
   });
-  ctx.strokeStyle = '#3b82f6';
+  ctx.strokeStyle = '#0284c7';
   ctx.lineWidth = 2.5;
   ctx.stroke();
 
@@ -596,14 +596,14 @@ function renderHourlyChart() {
       
       ctx.beginPath();
       ctx.arc(x, y, 3.5, 0, Math.PI * 2);
-      ctx.fillStyle = '#60a5fa';
+      ctx.fillStyle = '#0284c7';
       ctx.fill();
-      ctx.strokeStyle = '#0b0f17';
+      ctx.strokeStyle = '#ffffff';
       ctx.lineWidth = 1.5;
       ctx.stroke();
 
       // Label
-      ctx.fillStyle = '#94a3b8';
+      ctx.fillStyle = '#475569';
       ctx.font = '10px JetBrains Mono';
       ctx.textAlign = 'center';
       const hourStr = times[i].substring(11, 16);
@@ -637,18 +637,18 @@ function renderDailyForecast() {
     const precip = daily.precipitation_sum[idx] || 0;
 
     return `
-      <div class="flex items-center justify-between p-2.5 rounded-xl hover:bg-obsidian-800/80 transition text-xs border border-transparent hover:border-white/[0.05]">
-        <div class="w-20 font-medium text-white font-mono">${dayName}</div>
-        <div class="flex items-center space-x-2 text-gray-300 w-32">
+      <div class="flex items-center justify-between p-2.5 rounded-xl hover:bg-sky-100/70 transition text-xs border border-transparent hover:border-sky-200">
+        <div class="w-20 font-medium text-slate-900 font-mono">${dayName}</div>
+        <div class="flex items-center space-x-2 text-slate-600 w-32">
           <i class="fa-solid ${codeInfo.icon} text-sm w-5 text-center"></i>
           <span class="text-[11px] truncate">${codeInfo.label}</span>
         </div>
         <div class="flex items-center space-x-2 font-mono">
-          <span class="text-gray-400">${formatTemp(min)}</span>
-          <div class="w-16 h-1.5 bg-obsidian-700 rounded-full overflow-hidden relative">
-            <div class="absolute top-0 bottom-0 bg-gradient-to-r from-blue-500 to-amber-500 rounded-full" style="left: 10%; right: 10%;"></div>
+          <span class="text-slate-500">${formatTemp(min)}</span>
+          <div class="w-16 h-1.5 bg-sky-200 rounded-full overflow-hidden relative">
+            <div class="absolute top-0 bottom-0 bg-gradient-to-r from-sky-500 to-amber-500 rounded-full" style="left: 10%; right: 10%;"></div>
           </div>
-          <span class="text-white font-semibold">${formatTemp(max)}</span>
+          <span class="text-slate-900 font-semibold">${formatTemp(max)}</span>
         </div>
       </div>
     `;
