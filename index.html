@@ -80,14 +80,9 @@
                 <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
                 <span class="font-mono text-slate-700" id="utcTimeClock">--:--:-- UTC</span>
             </div>
-            <div class="flex items-center space-x-2 bg-white/70 border border-sky-200/80 px-2.5 py-1 rounded-xl text-xs shadow-sm">
-                <span class="text-[10px] font-mono font-semibold text-slate-400 uppercase tracking-wider">Unit</span>
-                <button onclick="toggleUnits()" id="unitToggleBtn" title="Toggle Temperature Unit (°C / °F)" class="bg-white hover:bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-lg text-xs font-mono font-medium text-slate-700 transition shadow-sm flex items-center space-x-1">
-                    <span id="unitCelsiusLabel" class="font-bold text-sky-600">°C</span>
-                    <span class="text-slate-300">/</span>
-                    <span id="unitFahrenheitLabel" class="text-slate-400 hover:text-slate-600">°F</span>
-                </button>
-            </div>
+            <button onclick="toggleUnits()" id="unitToggleBtn" class="bg-white/90 hover:bg-sky-50 border border-sky-200 px-3 py-1.5 rounded-xl text-xs font-mono font-medium text-slate-700 transition shadow-sm">
+                °C / km/h
+            </button>
         </div>
     </header>
 
